@@ -1,51 +1,37 @@
-# More projects
+# Frogger 3D
 
-Four projects made new for the browser. Click a picture to try it.
+Cross the road and the river in 3D, in your browser. Tic-tac-toe is included too.
 
-### [Fable search](https://mohamedelagamawy.github.io/demos/search/)
+**[Try it](https://mohamedelagamawy.github.io/demos/games/)**
 
-[![Fable search](https://mohamedelagamawy.github.io/img/search.webp)](https://mohamedelagamawy.github.io/demos/search/)
+[![Frogger 3D](https://mohamedelagamawy.github.io/img/games.webp)](https://mohamedelagamawy.github.io/demos/games/)
 
-Search 313 of Aesop’s fables by word, question or exact phrase. Words are cut to their stem with Porter’s algorithm, and a fable ranks higher when your words stand close together.
+## What it does
 
-Start it with `npm run dev:search`.
+- **Three levels**: day, sunset and night
+- **A 3D world** with moving water, traffic, logs, turtles and sound
+- **Play your way**: arrow keys, W A S D, swipe or a gamepad
+- **Tic-tac-toe** with a hard player that never loses
 
-### [Frogger 3D and tic-tac-toe](https://mohamedelagamawy.github.io/demos/games/)
+Built with React, TypeScript, Vite and Three.js.
 
-[![Frogger 3D and tic-tac-toe](https://mohamedelagamawy.github.io/img/games.webp)](https://mohamedelagamawy.github.io/demos/games/)
+## Run it on your computer
 
-Frogger with a Three.js world, moving water, sound, and day, sunset and night levels. The rules are separate from the drawing, so a test can play the whole game. The hard tic-tac-toe player never loses.
+You need Node.js 24 or newer.
 
-Start it with `npm run dev:games`.
+```
+npm install
+npm run dev
+```
 
-### [Smart image resizer](https://mohamedelagamawy.github.io/demos/resize/)
+`npm test` checks the rules, and `npm run build` makes the files for a web server.
 
-[![Smart image resizer](https://mohamedelagamawy.github.io/img/resize.webp)](https://mohamedelagamawy.github.io/demos/resize/)
+## How it works
 
-Makes a photo narrower by removing the least important pixels (seam carving). You can paint over what to keep or take out. The work runs in the background, so the page stays smooth.
+`src/road-rules.ts` holds the rules of Frogger and `src/world.ts` draws them with Three.js. Because the two are separate, a test can play the game without a screen. `src/grid-rules.ts` holds the rules of tic-tac-toe.
 
-Start it with `npm run dev:resize`.
+## Where it comes from
 
-### [Cipher lab](https://mohamedelagamawy.github.io/demos/ciphers/)
+The first versions were team projects: one game in C++ and one for Android. These are new versions, and none of the team’s code is here.
 
-[![Cipher lab](https://mohamedelagamawy.github.io/img/ciphers.webp)](https://mohamedelagamawy.github.io/demos/ciphers/)
-
-Caesar, Vigenère, Autokey, Rail fence, Hill and DES, each checked against published answers. It also breaks a Caesar message without the key.
-
-Start it with `npm run dev:ciphers`.
-
-## The bigger projects
-
-These have their own repositories: [Cairo transport guide](https://github.com/MohamedElAgamawy/cairo-transport-guide), [online shop](https://github.com/MohamedElAgamawy/online-shop), [museum desk](https://github.com/MohamedElAgamawy/museum-desk), [logic lab](https://github.com/MohamedElAgamawy/logic-lab), [FCIS Gym](https://github.com/MohamedElAgamawy/fcis-gym) and [food catering](https://github.com/MohamedElAgamawy/food-catering-java).
-
-## Run them on your computer
-
-You need Node.js 24 or newer. Run `npm install`, then one of the commands above. `npm test` checks the rules of all four.
-
-## Where they come from
-
-The first versions were course projects in C#, C++ and Java, and some were made with teammates. These are new versions in TypeScript, and none of the old code is here. I made them in 2026 with AI assistance.
-
-## Credits
-
-The fables are George Fyler Townsend’s translation from 1867 (public domain). The sample photos are from StockSnap (CC0).
+I made this version in 2026 with AI assistance. It isn’t client work.
