@@ -1,6 +1,6 @@
-# University projects
+# More projects
 
-Four projects from my years at Ain Shams University (2018 to 2022), made new for the browser. Click a picture to try it.
+Four projects made new for the browser. Click a picture to try it.
 
 ### [Fable search](https://mohamedelagamawy.github.io/demos/search/)
 
